@@ -28,3 +28,4 @@
 Get the latest version of the application and start tracking your stats today.
 
 👉 **[Download from Releases](../../releases)**
+ 
